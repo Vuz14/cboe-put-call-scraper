@@ -1,0 +1,12 @@
+{
+  "tickers": ["SPY", "QQQ", "AAPL"],
+  "output_file": "data/cboe_data.csv",
+  "start_date": null,
+  "end_date": null,
+  "max_retries": 3,
+  "retry_delay": 2,
+  "request_timeout": 15,
+  "rate_limit_delay": 1,
+  "log_file": "logs/scraper.log",
+  "log_level": "INFO"
+}
